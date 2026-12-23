@@ -1534,5 +1534,46 @@
       "status": "indexed-external",
       "note": "Pinned to 6d4f54c. Built and maintained by Lean Directory. The theorems cover the Lean checker over a documented transaction subset (README, What v0 accepts); the TypeScript wiring that calls it is tested, not proved."
     }
+  },
+  {
+    "slug": "sealed-arena",
+    "packageName": "deliremzi80/sealed-arena",
+    "version": "ff756693139d04aac8f99e37543116f86fb44951",
+    "tier": "ecosystem",
+    "category": "defi",
+    "summary": "Commit-reveal Solana duel escrow with a Lean 4.36.0 specification proving zero-sum payout conservation, rake bounds, and replay protection.",
+    "license": "MIT",
+    "repository": {
+      "url": "https://github.com/deliremzi80/sealed-arena",
+      "owner": "deliremzi80",
+      "repo": "sealed-arena",
+      "defaultBranch": "main"
+    },
+    "github": {
+      "stars": 0,
+      "language": "Lean",
+      "pushedAt": "2026-12-23T10:21:00Z",
+      "indexedAt": "2026-12-23T10:20:41.599Z"
+    },
+    "lean": {
+      "toolchain": "leanprover/lean4:v4.36.0",
+      "rootModule": "SealedArenaProof",
+      "requiresMathlib": false
+    },
+    "solana": {
+      "programs": [
+        "Native Rust",
+        "Devnet"
+      ],
+      "useCase": "Formally specifies commit-reveal duel escrow settlement invariants (zero-sum conservation, <= 500 bps rake cap, and no double-settlement) paired with a Solana Devnet program."
+    },
+    "install": {
+      "cli": "git clone https://github.com/deliremzi80/sealed-arena.git && cd sealed-arena && lake build",
+      "lakeRequire": "[[require]]\nname = \"sealed_arena\"\ngit = \"https://github.com/deliremzi80/sealed-arena\"\nrev = \"ff756693139d04aac8f99e37543116f86fb44951\""
+    },
+    "verification": {
+      "status": "indexed-external",
+      "note": "Builds with lake build on leanprover/lean4:v4.36.0 with 6/6 theorems, zero sorry, and zero custom axioms."
+    }
   }
 ]
